@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "json_to_anything"
+version = "1.0.0"
+description = "JSON → Anything converters (Python) — small, dependency-free helpers."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [ { name = "LayerTwo", email = "dev.layertwo@gmail.com" } ]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.8",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://github.com/dev-layertwo/json-to-anything-python"
+Repository = "https://github.com/dev-layertwo/json-to-anything-python"
+
+[project.scripts]
+json-any = "json_to_anything:cli"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["json_to_anything*"]
